@@ -1,4 +1,4 @@
-FROM nginx:stable-alpine
+FROM nginx:1.30.8-alpine
 
 WORKDIR /usr/share/nginx/html
 
